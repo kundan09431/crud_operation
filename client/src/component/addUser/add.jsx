@@ -1,8 +1,9 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import {Link, useNavigate} from 'react-router-dom'
 import './add.css'
 import axios from 'axios'
 import toast from 'react-hot-toast'
+
 
 
 const Add = () => {
@@ -22,7 +23,7 @@ const Add = () => {
 
   const submitForm = async(e) =>{
     e.preventDefault();
-    await axios.post(`${import.meta.env.VITE_API_URL}/api/create`, user)
+    await axios.post(`${process.env.REACT_APP_API_URL}/api/create`, user)
     .then((response)=>{
       toast.success(response.data.msg, {position:"top-right"})
       navigate("/")

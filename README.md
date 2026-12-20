@@ -65,3 +65,7 @@ Create a .env file inside the server folder:
 PORT=4000
 MONGOURL=your_mongodb_connection_string
 
+The client uses Create React App, so configure its API URL in `client/.env`:
+
+REACT_APP_API_URL=http://localhost:4000
+
